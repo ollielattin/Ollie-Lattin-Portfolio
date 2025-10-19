@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ollie Lattin — Bookings Assistant Portfolio</title>
+  <meta name="description" content="Portfolio of Ollie Lattin — event management, bookings assistance, artist liaison, and creative for UK music events." />
+  <style>
+    :root {
+      --bg: #0c0f10;
+      --card: #13171a;
+      --muted: #9aa5b1;
+      --text: #eef2f5;
+      --acc: #62e0a1; /* subtle green */
+      --link: #89c2ff;
+      --radius: 18px;
+      --shadow: 0 10px 30px rgba(0,0,0,.25);
+    }
+    html, body {margin:0; padding:0; background:var(--bg); color:var(--text); font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Inter, Arial, sans-serif;}
+    a {color: var(--link); text-decoration: none;}
+    a:hover { text-decoration: underline; }
+    .wrap {max-width: 1040px; margin: 0 auto; padding: 24px;}
+    header.hero {display:grid; grid-template-columns: 1.2fr .8fr; gap: 24px; align-items:center; margin-top: 24px;}
+    .card {background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow);}
+    .hero .intro {padding: 28px 28px 22px;}
+    h1 {font-size: clamp(28px, 4vw, 44px); margin: 0 0 8px;}
+    .subtitle {color: var(--muted); margin: 0 0 18px;}
+    .keyline {display:flex; gap:12px; flex-wrap: wrap; margin: 16px 0 6px;}
+    .pill {background: #0e1215; border:1px solid #1c2328; padding: 6px 10px; border-radius: 999px; color: #c6d0db; font-size: 13px;}
+    .cta {display:flex; gap:12px; flex-wrap: wrap; margin-top: 18px;}
+    .btn {display:inline-flex; align-items:center; gap:8px; padding: 10px 14px; border-radius: 12px; border:1px solid #2a333a; background:#161b1f; color:var(--text); font-weight:600;}
+    .btn.primary {background: var(--acc); color:#0b1310; border-color: transparent;}
+    .btn:hover {filter: brightness(1.06);}    
+    .hero .aside {padding: 18px;}
+    .contact {padding: 16px; border-radius: 14px; background:#0e1316; border:1px solid #212a30;}
+    .contact a {word-break: break-word;}
+
+    section {margin-top: 42px;}
+    section h2 {font-size: clamp(22px, 3vw, 30px); margin: 0 0 14px;}
+    .grid {display:grid; grid-template-columns: repeat(12, 1fr); gap: 18px;}
+
+    .case {grid-column: span 12; display:grid; grid-template-columns: 1fr 1fr; gap:18px; padding:18px;}
+    .case .meta {padding: 6px 6px 0;}
+    .case h3 {margin:0 0 6px; font-size: 20px;}
+    .case .facts {display:grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; margin-top: 8px;}
+    .small {font-size: 14px; color: var(--muted);}    
+    .case .img {background:#0a0d0f; border:1px solid #1c2328; border-radius: 14px; min-height: 220px; display:flex; align-items:center; justify-content:center; color:#637180;}
+
+    .cards {display:grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px;}
+    .doc {padding:16px;}
+
+    .gallery {display:grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px;}
+    .shot {aspect-ratio: 4/5; background:#0a0d0f; border:1px solid #1c2328; border-radius: 14px; display:flex; align-items:center; justify-content:center; color:#6f7d8a;}
+
+    footer {margin: 60px 0 40px; color: var(--muted); text-align:center;}
+
+    /* Print styles to produce a neat PDF from the browser */
+    @media print {
+      a {color: black; text-decoration: none;}
+      .btn, .cta {display:none !important;}
+      body {background: white; color: black;}
+      .card {box-shadow:none; border:1px solid #ddd;}
+    }
+
+    @media (max-width: 920px) {
+      header.hero {grid-template-columns: 1fr;}
+      .case {grid-template-columns: 1fr;}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="card intro">
+        <h1>Ollie Lattin</h1>
+        <p class="subtitle">Bookings & Events Assistant — artist liaison, advancing, programming support, and operations for UK clubs & festivals.</p>
+        <div class="keyline">
+          <span class="pill">Artist Liaison</span>
+          <span class="pill">Advancing</span>
+          <span class="pill">Contracts & Admin</span>
+          <span class="pill">Spreadsheets (Excel/Airtable)</span>
+          <span class="pill">Social & Creative</span>
+        </div>
+        <div class="cta">
+          <a class="btn primary" href="#work">View Case Studies</a>
+          <a class="btn" href="#docs">Admin Samples</a>
+          <a class="btn" href="#contact">Contact</a>
+          <a class="btn" href="assets/Ollie_Lattin_Portfolio.pdf" download>Download PDF</a>
+        </div>
+      </div>
+      <aside class="aside">
+        <div class="contact">
+          <strong>Contact</strong>
+          <p class="small">East Lodge, Rowler Manor Estate, NN13 5LN<br>+44 7713 925624<br><a href="mailto:ohlattin@hotmail.co.uk">ohlattin@hotmail.co.uk</a></p>
+          <p class="small">AAJA Radio — monthly host/DJ</p>
+          <p class="small">Available London / UK-wide</p>
+        </div>
+      </aside>
+    </header>
+
+    <section id="work">
+      <h2>Event & Bookings Case Studies</h2>
+      <div class="grid">
+        <!-- Case 1 -->
+        <article class="card case">
+          <div class="img">Add event photo/poster</div>
+          <div class="meta">
+            <h3>Origins Bath — 2024 Residency</h3>
+            <p>Senior Event Manager across multiple nights: coordinated artist liaison, handled hospitality & technical riders, hotel & transport, guestlist; managed ticketing teams; led social rollouts and creative; ran doors, sound & lighting checks; end-to-end setup and pack-down.</p>
+            <div class="facts small">
+              <div><strong>Role:</strong> Senior Event Manager</div>
+              <div><strong>Outcome:</strong> Multiple sell-outs; smooth advancing</div>
+              <div><strong>Skills:</strong> Advancing, contract tracking, comms</div>
+              <div><strong>Links:</strong> <a href="#">Gallery</a> · <a href="#">Promo</a></div>
+            </div>
+          </div>
+        </article>
+        <!-- Case 2 -->
+        <article class="card case">
+          <div class="img">Add event photo/poster</div>
+          <div class="meta">
+            <h3>Bath Open Air 2025 — Day Party @ Bath Racecourse</h3>
+            <p>Led a 3,000+ capacity outdoor show: booked Bristol-area DJs to expand draw; coordinated reps; managed social promotion & teams; oversaw event ops on the day.</p>
+            <div class="facts small">
+              <div><strong>Role:</strong> Senior Event Manager</div>
+              <div><strong>Outcome:</strong> 3,000+ cap show delivered</div>
+              <div><strong>Skills:</strong> Programming support, scaling ops</div>
+              <div><strong>Links:</strong> <a href="#">Running order</a> · <a href="#">Press</a></div>
+            </div>
+          </div>
+        </article>
+        <!-- Case 3 -->
+        <article class="card case">
+          <div class="img">Add event photo/poster</div>
+          <div class="meta">
+            <h3>Sala Southbank — Limin London (Self‑promoted)</h3>
+            <p>Co-promoted and delivered a sold‑out day party; handled bookings outreach, advancing, and on‑the‑day operations; produced creative assets and content.</p>
+            <div class="facts small">
+              <div><strong>Role:</strong> Co‑Promoter</div>
+              <div><strong>Outcome:</strong> Sell‑out</div>
+              <div><strong>Skills:</strong> End‑to‑end delivery</div>
+              <div><strong>Links:</strong> <a href="#">Deck</a> · <a href="#">Photos</a></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="docs">
+      <h2>Admin & Operations Samples</h2>
+      <p class="small">Redact sensitive info where needed. Provide real structure, even if content is fictionalised.</p>
+      <div class="cards">
+        <article class="card doc">
+          <h3>Bookings Tracker (Spreadsheet)</h3>
+          <p class="small">Artist · Agency · Offer · Hold/Confirm · Contract Sent · Invoice · Paid · Hospitality · Travel · Notes.</p>
+          <p><a href="assets/bookings-tracker.xlsx">Download .xlsx</a> · <a href="assets/bookings-tracker.pdf">Preview PDF</a></p>
+        </article>
+        <article class="card doc">
+          <h3>Artist Advance Sheet</h3>
+          <p class="small">Arrivals · Contacts · Tech & Hospitality Riders · Hotel & Transfers · Set times · Access & Parking · Emergency.</p>
+          <p><a href="assets/advance-sheet.pdf">View PDF</a></p>
+        </article>
+        <article class="card doc">
+          <h3>Sample Booking Email</h3>
+          <p class="small">Professional outreach to agent; clear ask, date holds, fee bracket, event context, and next steps.</p>
+          <p><a href="assets/sample-booking-email.pdf">View PDF</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="creative">
+      <h2>Promo & Creative</h2>
+      <div class="cards">
+        <article class="card doc">
+          <h3>Social Campaign — Origins Bath</h3>
+          <p class="small">Photoshop-led visuals, rollout calendar, captioning & analytics summary.</p>
+          <p><a href="assets/origins-campaign.pdf">One‑pager</a></p>
+        </article>
+        <article class="card doc">
+          <h3>AAJA Radio — Monthly Show</h3>
+          <p class="small">Curation notes + recent episode tracklist.</p>
+          <p><a href="#">Listen</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <h2>Event Photography</h2>
+      <div class="gallery">
+        <div class="shot">Add 35mm shot</div>
+        <div class="shot">Add live room shot</div>
+        <div class="shot">Add crowd shot</div>
+        <div class="shot">Add backstage shot</div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email <a href="mailto:ohlattin@hotmail.co.uk">ohlattin@hotmail.co.uk</a> · +44 7713 925624</p>
+      <p class="small">I’m keen to bring structured bookings support, crisp admin, and strong taste to a high‑standards team like The Columbo Group.</p>
+    </section>
+
+    <footer>
+      <p>© <span id="y"></span> Ollie Lattin · Built as a lightweight single page (no frameworks) for easy hosting on GitHub Pages/Netlify.</p>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
